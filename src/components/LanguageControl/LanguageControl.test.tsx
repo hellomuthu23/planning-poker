@@ -49,5 +49,6 @@ describe('LanguageControl component', () => {
     expect(screen.getByText(/Русский/)).toBeInTheDocument();
     expect(screen.getByText(/हिंदी/)).toBeInTheDocument();
     expect(screen.getByText(/தமிழ்/)).toBeInTheDocument();
+    expect(screen.getByText(/العربية/)).toBeInTheDocument();
   });
 });
