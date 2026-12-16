@@ -14,6 +14,7 @@ const LANGUAGES = [
   { value: 'hi-IN', label: 'हिंदी', flag: 'IN' },
   { value: 'ta-IN', label: 'தமிழ்', flag: 'IN' },
   { value: 'es-ES', label: 'Español', flag: 'ES' },
+  { value: 'ar', label: 'العربية', flag: 'SA' },
 ];
 
 export const LanguageControl: React.FC = () => {

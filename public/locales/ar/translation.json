@@ -1,0 +1,63 @@
+{
+  "toolbar": {
+    "menu": {
+      "about": "ما هو بوكر التخطيط؟",
+      "guide": "الدليل",
+      "examples": "أمثلة",
+      "newSession": "جلسة جديدة",
+      "joinSession": "الانضمام إلى جلسة"
+    }
+  },
+  "HomePage": {
+    "heroSection": {
+      "title": "تطبيق بوكر التخطيط المجاني",
+      "description": "تطبيق ويب مجاني ومفتوح المصدر لبوكر التخطيط، لتقدير قصص المستخدمين لفرق Agile وScrum. أنشئ جلسة وادعُ أعضاء فريقك لتقدير قصص المستخدمين بكفاءة."
+    }
+  },
+  "GameController": {
+    "autoReveal": "كشف تلقائي",
+    "average": "المتوسط",
+    "reveal": "اكشف",
+    "restart": "أعد البدء",
+    "delete": "حذف",
+    "exit": "خروج",
+    "invite": "دعوة",
+    "storyName": "اسم القصة",
+    "enterStoryName": "أدخل اسم القصة أو رقمها",
+    "inviteLinkCopied": "نُسخ رابط الدعوة إلى الحافظة",
+    "areYouSureDelete": "هل أنت متأكد؟ سيؤدي هذا إلى حذف هذه الجلسة وإزالة كل اللاعبين.",
+    "notStarted": "لم تبدأ",
+    "started": "بدأت",
+    "inProgress": "قيد التقدم",
+    "finished": "منتهية",
+    "Timer": {
+      "soundDisabledMod": "تفعيل الصوت",
+      "soundEnabledMod": "إيقاف الصوت",
+      "soundDisabledPlayer": "الصوت معطّل",
+      "soundEnabledPlayer": "الصوت مفعّل",
+      "startTimer": "ابدأ المؤقت",
+      "resetTimer": "أعد ضبط المؤقت",
+      "pauseTimer": "أوقف المؤقت مؤقتًا",
+      "closeTimer": "أغلق المؤقت"
+    }
+  },
+  "CardPicker": {
+    "ClickOnTheCardToVote": "انقر على البطاقة للتصويت",
+    "SessionNotReadyForVotingWaitForModeratorToStart": "الجلسة غير جاهزة للتصويت! انتظر بدء المشرف."
+  },
+  "CreateGame": {
+    "newSessionHeader": "إنشاء جلسة جديدة",
+    "sessionNameLabel": "اسم الجلسة",
+    "yourNameLabel": "اسمك",
+    "sessionSizingType": "نوع تقدير الجلسة",
+    "fibonacci": "فيبوناتشي (0، 1، 2، 3، 5، 8، 13، 21، 34، 55، 89)",
+    "shortFibonacci": "فيبوناتشي القصير (0، ½، 1، 2، 3، 5، 8، 13، 20، 40، 100)",
+    "tShirt": "قمصان (XXS، XS، S، M، L، XL، XXL)",
+    "tShirtAndNumber": "قمصان وأرقام (S، M، L، XL، 1، 2، 3، 4، 5)",
+    "custom": "مخصص",
+    "pleaseEnterValues": "أدخل قيمًا لخيارين مخصصين على الأقل.",
+    "allowMembersToManageSession": "السماح للأعضاء بإدارة الجلسة",
+    "creating": "جارٍ الإنشاء...",
+    "create": "إنشاء"
+  }
+}
